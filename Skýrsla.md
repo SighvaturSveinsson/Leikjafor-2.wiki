@@ -1,1 +1,3 @@
-Skýrsla
+GDD:
+
+Heimildir/Tutorials:
