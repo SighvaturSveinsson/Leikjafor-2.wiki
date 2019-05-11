@@ -1,4 +1,5 @@
-### Spilun leiks:
+### Höfundar:
+Daníel Þór Gestsson og Sighvatur Sveinsson
 
 ### Verkaskipti
 Sjá Leikur undir Projects á Github<br>
