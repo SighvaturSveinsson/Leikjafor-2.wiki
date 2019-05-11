@@ -2,7 +2,9 @@
 Daníel Þór Gestsson og Sighvatur Sveinsson
 
 ### Verkaskipti
-Sjá Leikur undir Projects á Github<br>
+Sighvatur sá mest um scripts og controllers<br>
+Daníel sá mest um animations og ui/map design<br>
+Sjá nánari verkaskipti undir Projects á Github<br>
 https://github.com/SighvaturSveinsson/Leikjafor-2/projects/4
 
 
